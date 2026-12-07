@@ -1,5 +1,7 @@
 # Masterclass to Playbook
 
+This project is closed.
+
 Landing page and free format sample: https://mariorodro.github.io/masterclass-to-playbook/
 
 Static HTML, CSS and JavaScript. No build step.
